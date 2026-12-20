@@ -14,10 +14,14 @@ It is populated with sample curriculum data based on Sreenidhi University's B.Te
 Make sure you have a C compiler (such as `gcc`) installed.
 
 1. Compile the source file:
+```bash
 gcc main.c -o university_course
+```
 
 2. Run the executable:
+```bash
 ./university_course
+```
 
 ## Sample Input and Output
 ```text
